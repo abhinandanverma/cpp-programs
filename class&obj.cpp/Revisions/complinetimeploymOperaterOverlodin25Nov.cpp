@@ -15,5 +15,5 @@ int main(){
 
     Complex c3 = c1 +c2; // class overloding
 
-    cout<<"Result : "<<c3.read <<" + "<<c3.imag<<"i"<<endl;
+    cout<<"Result : "<<c3.read <<" + "<<c3.imag<<endl;
 }

@@ -35,8 +35,8 @@ int main(){
     c3.seates= 5 ;
     c3.type= " suv " ;
     c3.display();
-
 //     cout<<c1.name<<" "<<c1.price<<" "<<c1.seates<<" "<<c1.type<<""<<endl;
 //     cout<<c2.name<<" "<<c2.price<<" "<<c2.seates<<" "<<c2.type<<""<<endl;
 //     cout<<c3.name<<" "<<c3.price<<" "<<c3.seates<<" "<<c3.type<<""<<endl;
+      return 0;
    }
