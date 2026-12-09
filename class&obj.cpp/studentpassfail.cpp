@@ -21,6 +21,7 @@ public:
 };
 
 int main() {
+    
     // Object banaya
     Student s1;
 

@@ -11,8 +11,8 @@ class Student {
       }
 
     void display(){
-        cout<< "Name =" <<name <<endl;
-        cout<<" RollNo =" << rollNo;
+        cout<<"Name =" <<name <<endl;
+        cout<<"RollNo =" << rollNo;
     }
 };
 int main(){

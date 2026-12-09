@@ -42,8 +42,8 @@
             int marke;
         void showDetails(){
             cout<< "Student Detials :"<<endl;
-            cout<<"Rollno =" << rollNo<<endl;
-            cout<<"Marke ="<< marke <<endl;
+            cout<<"Rollno = " << rollNo<<endl;
+            cout<<"Marke = "<< marke <<endl;
         }
     };
     int main(){
