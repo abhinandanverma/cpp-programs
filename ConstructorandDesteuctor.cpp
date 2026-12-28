@@ -6,7 +6,7 @@ public:
         cout<< "Constructor Called" <<endl;
     }
 
-    Student(){
+    ~Student(){
         cout << "Destructor Caled" <<endl;
 
     }

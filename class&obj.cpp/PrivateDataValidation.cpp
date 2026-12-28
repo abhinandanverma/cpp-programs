@@ -27,8 +27,7 @@ int main() {
     Student s1;
 
     s1.setMarks(85);
-    s1.showMarks();
-
+    
     s1.setMarks(112);
     s1.showMarks();
 

@@ -14,7 +14,7 @@ class cricket{
             cout<<this->name << " " << this->runs << " " << Avg <<endl;
             cout<<runs<<endl;
         }
-        int matches(){ //htis is integer tyep function
+        int matches(){ //this is a integer tyep function
             return runs/Avg; 
         }
 };

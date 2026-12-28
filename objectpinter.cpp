@@ -17,7 +17,7 @@ int main(){
     int *p = &x;
     cout<<p<<endl;
     cout<<*p<<endl;
-    *p = 100;
+    *p = 100; // x= 100
     cout<<x<<endl;
-    
+
 }
