@@ -5,7 +5,7 @@ class Cricketer{
         string name;
         int runs;
         float avg;
-        Cricketer(string name,int runs,float avg){
+        Cricketer(string name,int runs,float avg){ // Constructor
             this->name = name;
             this->runs = runs;
             this->avg = avg;
